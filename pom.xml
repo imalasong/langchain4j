@@ -138,6 +138,7 @@
 
         <!-- internal -->
         <module>internal/langchain4j-docu-chatbot-updater</module>
+        <module>demo</module>
     </modules>
 
     <properties>
